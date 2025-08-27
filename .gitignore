@@ -1,0 +1,36 @@
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data & artifacts (reproducible, not tracked)
+data/raw/
+data/interim/
+data/processed/
+models/
+db/
+!data/.gitkeep
+!models/.gitkeep
+!db/.gitkeep
+
+# Notebooks checkpoints
+**/.ipynb_checkpoints/
+
+# Reports generated
+docs/executive_report.pdf
+
+# Misc
+.env

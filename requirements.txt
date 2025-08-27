@@ -1,0 +1,31 @@
+# Core
+pandas==2.2.2
+numpy==1.26.4
+pyarrow==16.1.0
+
+# Data generation
+faker==25.8.0
+
+# DB/SQL
+SQLAlchemy==2.0.32
+sqlite-utils==3.37
+python-dotenv==1.0.1
+
+# Viz / App
+streamlit==1.37.1
+plotly==5.23.0
+matplotlib==3.9.0
+
+# QA
+pytest==8.2.0
+
+scikit-learn==1.5.1
+shap==0.45.1
+joblib==1.4.2
+
+transformers==4.42.4
+torch>=2.2.0 ; platform_system != "Darwin" or platform_machine != "arm64"
+accelerate>=0.30.0
+reportlab>=3.6.13
+
+
